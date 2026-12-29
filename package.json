@@ -1,6 +1,6 @@
 {
   "name": "dsh-delete-restart",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "DSH desktop plugin: global top-right one-click app restart in the titlebar, plus inline sidebar multi-select session deletion to trash with undo.",
   "type": "module",
   "main": "lib/index.js",

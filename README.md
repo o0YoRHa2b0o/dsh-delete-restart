@@ -7,7 +7,7 @@
 
 ## 适用版本
 
-- 针对 **DSH 0.4.0-alpha.1 桌面版**核实与测试。
+- 针对 **DSH 0.4.0-rc.1 桌面版**核实与适配。
 - 重启仅在桌面版可用；纯 `dsh web` 环境下按钮自动隐藏。
 
 ## 安装
@@ -29,7 +29,7 @@ dsh plugin --profile <profile> add github:o0YoRHa2b0o/dsh-delete-restart
 或从 Release 附带的 `.tgz` 包安装：
 
 ```bash
-dsh plugin --profile <profile> add <路径>/dsh-delete-restart-1.0.0.tgz
+dsh plugin --profile <profile> add <路径>/dsh-delete-restart-1.0.1.tgz
 ```
 
 安装后重启 DSH。
