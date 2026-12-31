@@ -1,3 +1,4 @@
+# dsh-delete-restart bundle 补丁：按包名挂载宿主插件，通过 profile 的 node_modules 解析。
 # dsh-delete-restart bundle patch: mount the host plugin under its package name,
 # resolved through the profile's node_modules.
 - insert:
