@@ -1,6 +1,6 @@
 {
   "name": "dsh-delete-restart",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "DSH 桌面版插件：顶部标题栏右上角一键重启应用，侧边栏列表内多选删除对话至回收站并支持撤销。 / DSH desktop plugin: global top-right one-click app restart in the titlebar, plus inline sidebar multi-select session deletion to trash with undo.",
   "type": "module",
   "main": "lib/index.js",
@@ -44,12 +44,13 @@
     "check": "node --check lib/index.js && node --check lib/client.js && node --check lib/restart-helper.cjs"
   },
   "license": "MIT",
+  "author": "o0YoRHa2b0o",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/o0YoRHa2b0o/dsh-delete-restart.git"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.0.1 || >=4.2.2-alpha.1 <5.0.0-0",
-    "@deepseek-ai/schemastery": "^3.18.1 || >=3.18.6-alpha.1 <4.0.0-0 || >=3.20.2-alpha.1 <4.0.0-0"
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/schemastery": "*"
   }
 }
